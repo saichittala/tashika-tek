@@ -823,7 +823,7 @@ button:focus-visible {
 }
 
 .bg-cream {
-  background: #060606;
+  background: #061319;
 }
 
 .bg-teal {
@@ -5002,43 +5002,43 @@ a.way:hover {
 }
 
 .service-tile[data-service='data-ai-delivery'] {
-  background: #523117;
-  border-color: #754723;
+  background: linear-gradient(150deg, #8a5a12, #3d2706);
+  border-color: #e2e2e218;
 }
 
 .service-tile[data-service='tech-debt-reduction'] {
-  background: #4E213C;
-  border-color: #733258;
+  background: linear-gradient(150deg, #7e2a50, #36122a);
+  border-color: #e2e2e218;
 }
 
 .service-tile[data-service='data-strategy-architecture'] {
-  background: #16474F;
-  border-color: #236B75;
+  background: linear-gradient(150deg, #16707a, #0b3940);
+  border-color: #e2e2e218;
 }
 
 .service-tile[data-service='data-engineering-integration'] {
-  background: #21335C;
-  border-color: #334E8A;
+  background: linear-gradient(150deg, #1b3a6b, #0b1830);
+  border-color: #e2e2e218;
 }
 
 .service-tile[data-service='data-platforms-cloud-modernization'] {
-  background: #163F66;
-  border-color: #246199;
+  background: linear-gradient(150deg, #1e5e8c, #0c2a44);
+  border-color: #e2e2e218;
 }
 
 .service-tile[data-service='analytics-bi-planning'] {
-  background: #3E451B;
-  border-color: #5E682B;
+  background: linear-gradient(150deg, #1e7055, #0b3126);
+  border-color: #e2e2e218;
 }
 
 .service-tile[data-service='ai-machine-learning'] {
-  background: #59261A;
-  border-color: #853B29;
+  background: linear-gradient(150deg, #4b3fa8, #1e1a4d);
+  border-color: #e2e2e218;
 }
 
 .service-tile[data-service='data-governance-quality-support'] {
-  background: #453324;
-  border-color: #694E38;
+  background: linear-gradient(150deg, #8c3a28, #3d170f);
+  border-color: #e2e2e218;
 }
 
 .tech-tiles-grid {
@@ -5072,11 +5072,10 @@ a.way:hover {
   grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.95fr);
   align-items: center;
   gap: 48px;
-  border: 1px solid rgba(95, 212, 222, 0.22);
+  border: 1px solid rgba(139, 124, 246, 0.35);
   background:
-    radial-gradient(65% 95% at 92% 12%, rgba(95, 212, 222, 0.26) 0%, transparent 58%),
-    radial-gradient(50% 80% at 8% 92%, rgba(28, 130, 141, 0.22) 0%, transparent 62%),
-    linear-gradient(135deg, #081315 0%, #0d2e33 54%, #15525a 100%);
+    linear-gradient(130deg, rgba(139, 124, 246, 0.22) 0%, rgba(28, 130, 141, 0.14) 100%),
+    #091820;
   box-shadow: none;
 }
 
@@ -5331,17 +5330,13 @@ a.way:hover {
 }
 
 .why-bento-card.is-featured.is-bronze {
-  background:
-    radial-gradient(85% 95% at 100% 0%, rgba(61, 194, 207, 0.26) 0%, transparent 60%),
-    linear-gradient(135deg, #0a1f23 0%, #11434a 52%, #1c828d 100%);
-  border-color: rgba(95, 212, 222, 0.28);
+  background: linear-gradient(150deg, #8a5a12 0%, #3d2706 100%);
+  border-color: rgba(242, 169, 59, 0.35);
 }
 
 .why-bento-card.is-featured.is-teal {
-  background:
-    radial-gradient(85% 95% at 0% 100%, rgba(28, 130, 141, 0.34) 0%, transparent 60%),
-    linear-gradient(140deg, #0d1416 0%, #0c2b30 56%, #145058 100%);
-  border-color: rgba(28, 130, 141, 0.32);
+  background: linear-gradient(150deg, #16707a 0%, #0b3940 100%);
+  border-color: rgba(95, 195, 201, 0.32);
 }
 
 .why-bento-card.is-featured .why-card-title {
@@ -5412,10 +5407,9 @@ a.way:hover {
   border-radius: var(--radius-xl);
   padding: 48px;
   background:
-    radial-gradient(62% 110% at 94% 0%, rgba(61, 194, 207, 0.32) 0%, transparent 58%),
-    radial-gradient(46% 78% at 8% 92%, rgba(28, 130, 141, 0.22) 0%, transparent 64%),
-    linear-gradient(125deg, #070d0e 0%, #0e3338 52%, #196973 100%);
-  border: 1px solid rgba(95, 212, 222, 0.22);
+    radial-gradient(60% 110% at 96% 10%, rgba(242, 169, 59, 0.22) 0%, transparent 58%),
+    linear-gradient(120deg, #0d2229 0%, #154048 52%, #3f2b0e 100%);
+  border: 1px solid #e2e2e218;
   color: var(--text-on-dark-cream);
   display: flex;
   flex-wrap: wrap;
@@ -6577,10 +6571,10 @@ a.way:hover {
   border-radius: var(--radius-xl);
   padding: 48px;
   background:
-    radial-gradient(60% 105% at 90% 8%, rgba(61, 194, 207, 0.34) 0%, transparent 58%),
-    radial-gradient(48% 78% at 10% 90%, rgba(28, 130, 141, 0.22) 0%, transparent 64%),
-    linear-gradient(125deg, #070d0e 0%, #0e3338 52%, #196973 100%);
-  border: 1px solid rgba(95, 212, 222, 0.22);
+    radial-gradient(60% 120% at 100% 100%, rgba(242, 169, 59, 0.3) 0%, transparent 60%),
+    radial-gradient(40% 80% at 0% 0%, rgba(95, 195, 201, 0.16) 0%, transparent 60%),
+    linear-gradient(120deg, #0c4a52 0%, #1c828d 62%, #24929d 100%);
+  border: 1px solid #e2e2e218;
   color: var(--text-on-dark);
   box-shadow: none;
 }
@@ -6630,7 +6624,7 @@ a.way:hover {
 
 .footer-shell {
   width: 100%;
-  background: #161616;
+  background: #03090c;
   border: 1px solid #e2e2e218;
   color: var(--text-on-dark-muted);
   border-radius: var(--radius-xl);
@@ -7586,7 +7580,7 @@ button:not(:disabled):active {
 }
 
 .home-flow .bg-cream {
-  background: #060606;
+  background: #061319;
 }
 
 .home-flow .bg-espresso {
@@ -7596,7 +7590,7 @@ button:not(:disabled):active {
 }
 
 .home-flow .partner-band-sec {
-  background: #060606;
+  background: #061319;
 }
 
 .figma-export-offscreen {

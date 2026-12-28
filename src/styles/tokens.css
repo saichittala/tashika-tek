@@ -21,38 +21,38 @@
   --color-slate-blue: #2f6fb0;
   --color-sky-tint: #e3f1ff;
 
-  --color-sand: #060606;
-  --color-cream: #060606;
-  --color-card: #161616;
-  --color-card-top: #202020;
-  --color-card-hover: #202020;
+  --color-sand: #061319;
+  --color-cream: #061319;
+  --color-card: #0c1c24;
+  --color-card-top: #122731;
+  --color-card-hover: #122731;
   --color-white: #ffffff;
   --color-sand-border: #e2e2e218;
   --color-sand-line: #e2e2e218;
-  --color-sand-mid: #202020;
-  --color-sand-chip: #202020;
-  --color-sand-mute: #202020;
+  --color-sand-mid: #122731;
+  --color-sand-chip: #122731;
+  --color-sand-mute: #122731;
   --color-sand-btn-border: rgba(255, 255, 255, 0.22);
   --color-sand-dashed: rgba(255, 255, 255, 0.2);
 
-  --color-espresso: #060606;
-  --color-ink: #060606;
+  --color-espresso: #061319;
+  --color-ink: #061319;
   --color-brand: #1c828d;
-  --color-brand-hover: #156b75;
-  --color-bronze: #2fb3c0;
-  --color-bronze-dark: #145e66;
-  --color-bronze-deep: #5fd4de;
-  --color-bronze-warm: #2fb3c0;
-  --color-bronze-mid: #4ac4d0;
-  --color-bronze-light: #72dce5;
-  --color-amber: #7fc6c2;
-  --color-amber-hover: #99d6d3;
-  --color-amber-soft: #a9e2e8;
-  --color-amber-tint: rgba(28, 130, 141, 0.2);
-  --color-amber-pale: rgba(28, 130, 141, 0.18);
-  --color-amber-cream: #f0f9fa;
-  --color-amber-gold: #4ab5c0;
-  --color-amber-gold-2: #379ca7;
+  --color-brand-hover: #22939f;
+  --color-bronze: #5fc3c9;
+  --color-bronze-dark: #12606a;
+  --color-bronze-deep: #9fe7e0;
+  --color-bronze-warm: #5fc3c9;
+  --color-bronze-mid: #5fc3c9;
+  --color-bronze-light: #9fe7e0;
+  --color-amber: #f2a93b;
+  --color-amber-hover: #ffbb52;
+  --color-amber-soft: #ffd08a;
+  --color-amber-tint: rgba(242, 169, 59, 0.16);
+  --color-amber-pale: rgba(242, 169, 59, 0.14);
+  --color-amber-cream: #ffd08a;
+  --color-amber-gold: #5fc3c9;
+  --color-amber-gold-2: #1c828d;
   --color-terracotta: #c8572e;
   --color-rust: #8a3520;
   --color-rust-light: #d86a3e;
@@ -167,8 +167,8 @@
   --alpha-coral-20: rgba(232, 132, 106, 0.2);
 
   /* ---------- Hero & Theme Accents ---------- */
-  --hero-color: #060606;
-  --section-color: #060606;
+  --hero-color: #061319;
+  --section-color: #061319;
   --accent: #1c828d;
   --bg-sand: var(--color-sand);
   --bg-cream: var(--color-cream);
@@ -176,49 +176,51 @@
   --text-dark: var(--text-primary);
   --bronze: var(--color-bronze);
 
-  --hero-delivery: #060606;
-  --hero-debt: #060606;
-  --hero-sap: #060606;
-  --hero-databricks: #060606;
-  --hero-azure: #060606;
-  --hero-analytics: #060606;
-  --hero-agents: #060606;
-  --hero-ml: #060606;
-  --hero-partner: #060606;
-  --hero-services: #060606;
+  --hero-delivery: #061319;
+  --hero-debt: #061319;
+  --hero-sap: #061319;
+  --hero-databricks: #061319;
+  --hero-azure: #061319;
+  --hero-analytics: #061319;
+  --hero-agents: #061319;
+  --hero-ml: #061319;
+  --hero-partner: #061319;
+  --hero-services: #061319;
 
   /* ---------- Gradients ---------- */
-  --grad-hero-overview: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1.4px),
-    radial-gradient(62% 78% at 88% 16%, rgba(28, 130, 141, 0.34) 0%, rgba(28, 130, 141, 0) 60%),
-    radial-gradient(55% 70% at 18% 85%, rgba(28, 130, 141, 0.22) 0%, rgba(28, 130, 141, 0) 62%),
-    linear-gradient(150deg, #060606 0%, #0b2428 58%, #10373c 100%);
-  --grad-hero-bottom: linear-gradient(0deg, #060606 0%, rgba(6, 6, 6, 0) 38%);
-  --grad-sand-sec: radial-gradient(50% 44% at 15% 50%, rgba(28, 130, 141, 0.1) 0%, rgba(28, 130, 141, 0) 70%),
-    #060606;
-  --grad-cream-sec: #060606;
-  --grad-teal-sec: radial-gradient(55% 44% at 82% 50%, rgba(28, 130, 141, 0.16) 0%, rgba(28, 130, 141, 0) 70%),
-    #060606;
-  --grad-espresso-sec: radial-gradient(55% 44% at 18% 50%, rgba(28, 130, 141, 0.14) 0%, rgba(28, 130, 141, 0) 70%),
-    #060606;
-  --grad-card-light: #141414;
-  --grad-partner-band: radial-gradient(60% 120% at 100% 0%, rgba(28, 130, 141, 0.38) 0%, rgba(28, 130, 141, 0) 60%),
-    linear-gradient(120deg, #060606 0%, #0c2c30 55%, #144d54 100%);
-  --grad-cta-tile: radial-gradient(60% 120% at 100% 0%, rgba(28, 130, 141, 0.38) 0%, rgba(28, 130, 141, 0) 60%),
-    linear-gradient(110deg, #060606 0%, #0c2c30 58%, #144d54 100%);
-  --grad-hero2-dark: linear-gradient(0deg, #060606 0%, rgba(6, 6, 6, 0) 24%),
+  --grad-hero-overview: radial-gradient(rgba(95, 195, 201, 0.06) 1px, transparent 1.4px),
+    radial-gradient(62% 78% at 88% 16%, rgba(28, 130, 141, 0.36) 0%, rgba(28, 130, 141, 0) 60%),
+    radial-gradient(55% 70% at 18% 85%, rgba(29, 63, 143, 0.24) 0%, rgba(29, 63, 143, 0) 62%),
+    linear-gradient(150deg, #061319 0%, #0a1d25 58%, #0e2b34 100%);
+  --grad-hero-bottom: linear-gradient(0deg, #061319 0%, rgba(6, 19, 25, 0) 38%);
+  --grad-sand-sec: linear-gradient(180deg, #061319 0%, transparent 18%, transparent 82%, #061319 100%),
+    radial-gradient(65% 70% at 92% 55%, rgba(242, 169, 59, 0.1) 0%, transparent 65%),
+    #061319;
+  --grad-cream-sec: #061319;
+  --grad-teal-sec: linear-gradient(180deg, #061319 0%, transparent 18%, transparent 82%, #061319 100%),
+    radial-gradient(65% 70% at 88% 50%, rgba(28, 130, 141, 0.16) 0%, transparent 65%),
+    #061319;
+  --grad-espresso-sec: linear-gradient(180deg, #061319 0%, transparent 18%, transparent 82%, #061319 100%),
+    radial-gradient(65% 70% at 12% 50%, rgba(79, 120, 230, 0.14) 0%, transparent 65%),
+    #061319;
+  --grad-card-light: #0c1c24;
+  --grad-partner-band: linear-gradient(120deg, #0e262e 0%, #16444d 52%, #473010 100%);
+  --grad-cta-tile: radial-gradient(60% 120% at 100% 100%, rgba(242, 169, 59, 0.28) 0%, transparent 60%),
+    linear-gradient(120deg, #0a373e 0%, #156670 58%, #1c828d 100%);
+  --grad-hero2-dark: linear-gradient(0deg, #061319 0%, rgba(6, 19, 25, 0) 24%),
+    radial-gradient(55% 60% at 85% 32%, rgba(28, 130, 141, 0.26) 0%, rgba(28, 130, 141, 0) 70%),
+    #061319;
+  --grad-hero2-light: linear-gradient(0deg, #061319 0%, rgba(6, 19, 25, 0) 24%),
     radial-gradient(55% 60% at 85% 32%, rgba(28, 130, 141, 0.24) 0%, rgba(28, 130, 141, 0) 70%),
-    #060606;
-  --grad-hero2-light: linear-gradient(0deg, #060606 0%, rgba(6, 6, 6, 0) 24%),
-    radial-gradient(55% 60% at 85% 32%, rgba(28, 130, 141, 0.22) 0%, rgba(28, 130, 141, 0) 70%),
-    #060606;
-  --grad-hero-cards-band: #060606;
-  --grad-ai-banner: radial-gradient(65% 95% at 92% 12%, rgba(28, 130, 141, 0.32) 0%, rgba(28, 130, 141, 0) 60%),
-    linear-gradient(135deg, #060606 0%, #0b2428 55%, #123e44 100%);
-  --grad-showcase: #141414;
-  --grad-showcase-core: #112629;
-  --grad-showcase-ai: #132c30;
-  --grad-photo: linear-gradient(150deg, #279ca8 0%, #1c828d 45%, #0f3d44 100%);
-  --grad-h1-accent: linear-gradient(120deg, #f4fafa 0%, #9ce0e6 55%, #3dc2cf 100%);
+    #061319;
+  --grad-hero-cards-band: #061319;
+  --grad-ai-banner: linear-gradient(130deg, rgba(139, 124, 246, 0.2) 0%, rgba(28, 130, 141, 0.14) 100%),
+    #091820;
+  --grad-showcase: #0c1c24;
+  --grad-showcase-core: #0e2a33;
+  --grad-showcase-ai: #112438;
+  --grad-photo: linear-gradient(150deg, #5fc3c9 0%, #1c828d 45%, #0c3940 100%);
+  --grad-h1-accent: linear-gradient(90deg, #5fc3c9 0%, #9fe7e0 45%, #f2a93b 100%);
 
   /* Slide & Thumb Gradients */
   --grad-slide-delivery: linear-gradient(135deg, #279ca8 0%, #1c828d 55%, #0f3d44 100%);
