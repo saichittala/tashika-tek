@@ -66,8 +66,8 @@ a:hover {
 
 a:focus-visible,
 button:focus-visible {
-  outline: 3px solid var(--accent);
-  outline-offset: 3px;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(28, 130, 141, 0.33);
 }
 
 .visually-hidden {
@@ -1015,7 +1015,7 @@ button:focus-visible {
   height: 46px;
   border-radius: var(--radius-md);
   background: var(--color-amber-tint);
-  color: var(--bronze);
+  color: var(--color-amber);
 }
 
 .alert-chip {
@@ -1023,7 +1023,7 @@ button:focus-visible {
   height: 40px;
   border-radius: var(--radius-md);
   background: var(--color-amber-pale);
-  color: var(--color-brand);
+  color: var(--color-amber);
 }
 
 .chip-amber {
@@ -1308,9 +1308,9 @@ button:focus-visible {
 }
 
 .tag-service {
-  background: var(--alpha-amber-18);
-  color: var(--color-amber-soft);
-  border: 1px solid var(--alpha-amber-38);
+  background: var(--color-amber-tint);
+  color: var(--color-amber);
+  border: 1px solid rgba(242, 169, 59, 0.35);
 }
 
 .tag-tech {
@@ -1876,8 +1876,9 @@ button:focus-visible {
 }
 
 .seg input:focus-visible+span {
-  outline: 3px solid var(--accent);
-  outline-offset: 3px;
+  outline: none;
+  border-color: var(--color-brand);
+  box-shadow: 0 0 0 3px rgba(28, 130, 141, 0.33);
 }
 
 .form-grid {
@@ -1909,13 +1910,28 @@ button:focus-visible {
   color: var(--text-dark);
   min-height: 44px;
   width: 100%;
+  transition: border-color var(--duration-fast) ease, box-shadow var(--duration-fast) ease;
+}
+
+.form-card input:hover,
+.form-card select:hover,
+.form-card textarea:hover {
+  border-color: var(--text-primary);
+}
+
+.form-card input:focus,
+.form-card select:focus,
+.form-card textarea:focus {
+  outline: none;
+  border-color: var(--color-brand);
 }
 
 .form-card input:focus-visible,
 .form-card select:focus-visible,
 .form-card textarea:focus-visible {
-  outline: 3px solid var(--accent);
-  outline-offset: 1px;
+  outline: none;
+  border-color: var(--color-brand);
+  box-shadow: 0 0 0 3px rgba(28, 130, 141, 0.33);
 }
 
 .check-grid {
@@ -8036,6 +8052,22 @@ button:not(:disabled):active {
   color: var(--text-primary);
   font: inherit;
   font-size: 14px;
+  transition: border-color var(--duration-fast) ease, box-shadow var(--duration-fast) ease;
+}
+
+.career-filter-field select:hover {
+  border-color: var(--text-primary);
+}
+
+.career-filter-field select:focus {
+  outline: none;
+  border-color: var(--color-brand);
+}
+
+.career-filter-field select:focus-visible {
+  outline: none;
+  border-color: var(--color-brand);
+  box-shadow: 0 0 0 3px rgba(28, 130, 141, 0.33);
 }
 
 .careers-groups {

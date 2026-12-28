@@ -40,7 +40,7 @@
   --control-fill: var(--control-on);
   /* Pointer focus draws no ring (product decision). --focus-ring is the halo a few fields drew for any input method, so it stays transparent.
      Keyboard focus uses the outline at the end of this file; tune it with --focus-outline, --focus-outline-width and --focus-outline-offset. */
-  --focus-ring: transparent;
+  --focus-ring: rgba(28, 130, 141, 0.33);
   /* Categorical palette: one cool pastel family for tags, method labels, chart series and status. Light values are deepened so text
      reads at AA on a soft tint of itself; dark values are the bright pastels. Tint them with color-mix(in oklab, …), never oklch. */
   --tone-teal: oklch(50% .095 182);
@@ -123,7 +123,7 @@
   --border: #e2e2e218;
   --border-subtle: #e2e2e218;
   --border-strong: oklch(40% 0 0);
-  --focus-ring: transparent;
+  --focus-ring: rgba(28, 130, 141, 0.33);
   --accent: oklch(80% 0 0);
   --accent-strong: oklch(91% 0 0);
   --accent-subtle: oklch(80% 0 0 / .13);
@@ -227,8 +227,8 @@
      --focus-outline-width     default 2px
      --focus-outline-offset    default 2px; components inside clipped containers set a negative offset */
 :focus:not(:focus-visible),
-:is(input:not([type="button"], [type="checkbox"], [type="color"], [type="file"], [type="image"], [type="radio"], [type="range"], [type="reset"], [type="submit"]), textarea, [contenteditable]:not([contenteditable="false"]), [role="menuitem"], [role="menuitemcheckbox"], [role="menuitemradio"], [role="option"], [tabindex="-1"]):focus { outline: none !important; }
+:is(input:not([type="button"], [type="checkbox"], [type="color"], [type="file"], [type="image"], [type="radio"], [type="range"], [type="reset"], [type="submit"]), textarea, [contenteditable]:not([contenteditable="false"]), [role="menuitem"], [role="menuitemcheckbox"], [role="menuitemradio"], [role="option"], [tabindex="-1"]):focus { outline: none; }
 :focus-visible:not(input:not([type="button"], [type="checkbox"], [type="color"], [type="file"], [type="image"], [type="radio"], [type="range"], [type="reset"], [type="submit"]), textarea, [contenteditable]:not([contenteditable="false"]), [role="menuitem"], [role="menuitemcheckbox"], [role="menuitemradio"], [role="option"], [tabindex="-1"]) {
-  outline: var(--focus-outline-width, 2px) solid var(--focus-outline, color-mix(in oklab, var(--accent-strong) 72%, transparent)) !important;
-  outline-offset: var(--focus-outline-offset, 2px) !important;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(28, 130, 141, 0.33);
 }
