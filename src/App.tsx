@@ -45,6 +45,11 @@ const SapProgramsPage = lazy(() => import('./pages/TechnologyPages').then((m) =>
 const TechnologyOverviewPage = lazy(() =>
   import('./pages/TechnologyPages').then((m) => ({ default: m.TechnologyOverviewPage })),
 );
+const ResourceManagementPage = lazy(() =>
+  import('./pages/TalentPages').then((m) => ({ default: m.ResourceManagementPage })),
+);
+const CareersPage = lazy(() => import('./pages/TalentPages').then((m) => ({ default: m.CareersPage })));
+const JobDetailPage = lazy(() => import('./pages/TalentPages').then((m) => ({ default: m.JobDetailPage })));
 
 interface PageMeta {
   title: string;
@@ -52,111 +57,134 @@ interface PageMeta {
 }
 
 const DEFAULT_DESCRIPTION =
-  'Aikyanix Core brings together experienced data consultants and engineers who design, build and support the data platforms, reporting and AI your business runs on.';
+  'Experienced data consultants and engineers in Hyderabad who design, build and support data platforms, reporting and AI for clients and partners worldwide.';
 
 const PAGE_META: Record<string, PageMeta> = {
   home: {
-    title: 'Aikyanix Core | Data and AI delivery, owned end to end',
+    title: 'Data, Analytics & AI Consulting | Tashika Tek',
     description: DEFAULT_DESCRIPTION,
   },
   about: {
-    title: 'About | Aikyanix Core',
+    title: 'About Us | Tashika Tek',
     description:
-      'Aikyanix Core was formed by experienced data professionals to deliver analytics, data engineering, platform modernization and AI with clear ownership.',
+      'Experienced data and AI professionals working as one team, delivering from Hyderabad for clients across time zones.',
   },
   services: {
-    title: 'Services | Aikyanix Core',
+    title: 'Data, Analytics & AI Services | Tashika Tek',
     description:
-      'Data, analytics and AI services across the full data lifecycle: Data & AI Delivery, Tech Debt Reduction, Strategy, Engineering, Platforms, BI, AI/ML and Governance.',
+      'Delivery, tech debt reduction, strategy, engineering, platforms, analytics, AI and governance services across the data lifecycle.',
   },
   'data-ai-delivery': {
-    title: 'Data & AI Project Delivery | Aikyanix Core',
+    title: 'Data & AI Project Delivery | Tashika Tek',
     description:
-      'End-to-end delivery of data and AI projects, from first assessment to production, by one experienced and accountable team.',
+      'End-to-end delivery of data and AI projects, from first assessment to production, by one accountable team.',
   },
   'tech-debt-reduction': {
-    title: 'Data Tech Debt Reduction | Aikyanix Core',
+    title: 'Data Tech Debt Reduction | Tashika Tek',
     description:
-      'Find and fix the duplicate pipelines, unused reports and legacy logic that make your data environment slow and costly to change.',
+      'Find and fix duplicate pipelines, unused reports and legacy logic that make data environments slow and costly.',
   },
   'data-strategy-architecture': {
-    title: 'Data Strategy & Architecture | Aikyanix Core',
+    title: 'Data Strategy & Architecture | Tashika Tek',
     description:
-      'Current-state assessments, target architecture and prioritized roadmaps that connect data investment to business priorities.',
+      'Assessments, target architecture and prioritized roadmaps that connect data investment to business priorities.',
   },
   'data-engineering-integration': {
-    title: 'Data Engineering & Integration | Aikyanix Core',
+    title: 'Data Engineering & Integration | Tashika Tek',
     description:
-      'Reliable pipelines, integrations and orchestration that move data cleanly between your systems with testing and monitoring built in.',
+      'Reliable pipelines, integrations and orchestration that connect your systems and cut manual work.',
   },
   'data-platforms-cloud-modernization': {
-    title: 'Data Platforms & Cloud Modernization | Aikyanix Core',
+    title: 'Data Platforms & Cloud Migration | Tashika Tek',
     description:
-      'Design, build and phased migration of data warehouses, data lakes and lakehouse platforms in the cloud.',
+      'Design, build and migration of data warehouses, lakes and lakehouse platforms, without disrupting reporting.',
   },
   'analytics-bi-planning': {
-    title: 'Analytics, BI & Planning | Aikyanix Core',
+    title: 'Analytics, BI & Planning | Tashika Tek',
     description:
-      'Dashboards, semantic models and planning solutions built around real decisions and numbers your teams trust.',
+      'Dashboards, semantic models and planning solutions built on shared definitions people trust.',
   },
   'ai-machine-learning': {
-    title: 'AI & Machine Learning | Aikyanix Core',
+    title: 'AI & Machine Learning Services | Tashika Tek',
     description:
-      'AI readiness, use-case selection and production-ready machine learning built on trustworthy data.',
+      'AI readiness, use-case prioritization and production machine learning on trustworthy data.',
   },
   'data-governance-quality-support': {
-    title: 'Data Governance, Quality & Support | Aikyanix Core',
+    title: 'Data Governance & Quality | Tashika Tek',
     description:
-      'Practical governance, data quality controls, performance optimization and ongoing support for your data platform.',
+      'Practical governance, data quality, performance tuning and ongoing support for your data platform.',
   },
   technology: {
-    title: 'Data & AI Technology | Aikyanix Core',
+    title: 'Data & AI Technology | Tashika Tek',
     description:
-      'SAP, Databricks, Microsoft Azure, Power BI, Microsoft Fabric and AI agents, chosen and combined to fit your systems and goals.',
+      'SAP, Databricks, Microsoft Azure, Power BI, Microsoft Fabric, and AI assistants and agents.',
   },
   'sap-programs': {
-    title: 'SAP Datasphere, BDC & Joule Programs | Aikyanix Core',
+    title: 'SAP Datasphere, BDC & Joule | Tashika Tek',
     description:
-      'SAP Business Data Cloud, SAP Datasphere, SAP Analytics Cloud, SAP BW modernization and Joule, connected to the rest of your data.',
+      'SAP Business Data Cloud, SAP Datasphere, SAP Analytics Cloud, BW modernization and Joule, connected to the rest of your data.',
   },
   databricks: {
-    title: 'Databricks Lakehouse & Genie Services | Aikyanix Core',
+    title: 'Databricks Lakehouse & Genie | Tashika Tek',
     description:
-      'Databricks lakehouse design, Lakeflow pipelines, Unity Catalog governance, AI/BI dashboards and Genie on governed data.',
+      'Lakehouse architecture, pipelines, Unity Catalog governance, AI/BI dashboards and Genie on Databricks.',
   },
   'azure-services': {
-    title: 'Azure Data & AI Services | Aikyanix Core',
+    title: 'Azure Data & AI Services | Tashika Tek',
     description:
-      'Data integration, storage, analytics and AI on Microsoft Azure, including Microsoft Foundry and Azure Databricks.',
+      'Data integration, storage, analytics and AI on Microsoft Azure, including Microsoft Foundry.',
   },
   'data-analytics': {
-    title: 'Power BI & Microsoft Fabric Services | Aikyanix Core',
+    title: 'Power BI & Microsoft Fabric | Tashika Tek',
     description:
-      'Power BI semantic models, reports and Microsoft Fabric platforms that are fast, consistent and ready for Copilot.',
+      'Power BI and Microsoft Fabric reporting and semantic models, ready for Copilot.',
   },
   'ai-agents': {
-    title: 'AI Assistants & Agents | Aikyanix Core',
+    title: 'AI Assistants & Agents | Tashika Tek',
     description:
-      'AI assistants and agents that work with your business data across SAP, Databricks and Microsoft, with the guardrails they need.',
+      'Design, build and govern AI assistants and agents across SAP, Databricks and Microsoft.',
+  },
+  'resource-management': {
+    title: 'Data & AI Talent & Teams | Tashika Tek',
+    description:
+      'Data engineers, analytics developers, AI specialists and platform consultants on contract, as dedicated teams or contract-to-hire.',
   },
   partner: {
-    title: 'Partner With Us | Aikyanix Core',
+    title: 'Delivery Partner for Consulting Firms | Tashika Tek',
     description:
-      'A dependable data, analytics and AI delivery partner for consulting firms and systems integrators.',
+      'Defined-scope delivery or embedded data and AI specialists for consultancies and systems integrators.',
+  },
+  careers: {
+    title: 'Careers | Tashika Tek',
+    description:
+      'Build your data and AI career in Hyderabad. See open roles in data engineering, analytics, AI and enterprise platforms.',
   },
   contact: {
-    title: 'Contact | Aikyanix Core',
+    title: 'Contact Us | Tashika Tek',
     description:
-      'Tell us what you are working on. Whether you are planning a project or looking for a delivery partner, we will reply within 2 business days.',
+      'Tell us about your project, partnership or resource need. We’ll reply with next steps.',
   },
   'contact-partner': {
-    title: 'Partner Contact | Aikyanix Core',
+    title: 'Partner Contact | Tashika Tek',
     description:
-      'Discuss a consulting or delivery partnership opportunity with Aikyanix Core.',
+      'Discuss a consulting or delivery partnership opportunity with Tashika Tek.',
+  },
+  'contact-talent': {
+    title: 'Share Your Requirement | Tashika Tek',
+    description:
+      'Share the data, analytics or AI roles you need and we will come back with matching profiles and next steps.',
   },
   legal: {
-    title: 'Privacy Policy and Terms of Use | Aikyanix Core',
-    description: 'Privacy Policy and Terms of Use for Aikyanix Core LLC.',
+    title: 'Privacy Policy and Terms of Use | Tashika Tek',
+    description: 'Privacy Policy and Terms of Use for Tashika Tek Software Solutions.',
+  },
+  'privacy-policy': {
+    title: 'Privacy Policy | Tashika Tek',
+    description: 'Privacy Policy for Tashika Tek Software Solutions.',
+  },
+  'terms-of-use': {
+    title: 'Terms of Use | Tashika Tek',
+    description: 'Terms of Use for Tashika Tek Software Solutions.',
   },
 };
 
@@ -189,7 +217,7 @@ export default function App() {
 
   useEffect(() => {
     const meta = PAGE_META[route] || {
-      title: 'Page not found | Aikyanix Core',
+      title: 'Page not found | Tashika Tek',
       description: DEFAULT_DESCRIPTION,
     };
     document.title = meta.title;
@@ -327,6 +355,9 @@ export default function App() {
   }, [route]);
 
   const renderPage = () => {
+    if (route.startsWith('careers/')) {
+      return <JobDetailPage slug={route.replace(/^careers\//, '')} />;
+    }
     switch (route) {
       case 'home':
         return <HomePage />;
@@ -362,13 +393,21 @@ export default function App() {
         return <DataAnalyticsPage />;
       case 'ai-agents':
         return <AiAgentsPage />;
+      case 'resource-management':
+        return <ResourceManagementPage />;
       case 'partner':
         return <PartnerPage />;
+      case 'careers':
+        return <CareersPage />;
       case 'contact':
         return <ContactPage />;
       case 'contact-partner':
-        return <ContactPage isPartner />;
+        return <ContactPage initialMode="partner" />;
+      case 'contact-talent':
+        return <ContactPage initialMode="talent" />;
       case 'legal':
+      case 'privacy-policy':
+      case 'terms-of-use':
         return <LegalPage />;
       default:
         return <NotFoundPage />;

@@ -25,102 +25,116 @@ interface HeroSlide {
 const HERO_SLIDES: HeroSlide[] = [
   {
     id: 'overview',
-    label: '1 of 7: Overview',
+    label: '1 of 8: Overview',
     thumbKicker: 'OVERVIEW',
-    thumbTitle: 'Aikyanix Core',
-    thumbGrad: 'radial-gradient(120% 120% at 15% 0%, rgba(45, 212, 191, 0.38), transparent 60%), linear-gradient(135deg, #0D3B40 0%, #071C20 100%)',
-    thumbKickerColor: '#F2E6D3',
+    thumbTitle: 'Tashika Tek',
+    thumbGrad: 'radial-gradient(120% 120% at 15% 0%, rgba(28, 130, 141, 0.48), transparent 60%), linear-gradient(135deg, #0D3B40 0%, #071C20 100%)',
+    thumbKickerColor: '#F0F7F7',
     bg: 'var(--hero-color)',
     kicker: 'Data, analytics and AI consulting',
-    title: 'Data and AI delivery, owned end to end.',
-    lead: 'Aikyanix Core brings together experienced data consultants and engineers who design, build and support the data platforms, reporting and AI your business runs on. We stay accountable until the work holds up in production.',
+    title: 'Data and AI, owned end to end.',
+    lead: 'Tashika Tek brings together experienced data consultants and engineers who design, build and support the data platforms, reporting and AI your business runs on. We stay accountable until the work holds up in production.',
     primaryCta: { label: 'Discuss your project', href: '#contact' },
     secondaryCta: { label: 'Partner with us', href: '#partner' },
     isMain: true,
   },
   {
     id: 'data-ai-delivery',
-    label: '2 of 7: Data & AI Delivery',
+    label: '2 of 8: Data & AI Delivery',
     thumbKicker: 'SERVICE',
     thumbTitle: 'Data & AI Delivery',
-    thumbGrad: 'radial-gradient(120% 120% at 15% 0%, rgba(245, 158, 11, 0.42), transparent 60%), linear-gradient(135deg, #5C3312 0%, #261407 100%)',
-    thumbKickerColor: '#FFE2BF',
-    bg: '#3A2414',
-    rightGrad: 'linear-gradient(135deg, #C68A4E 0%, #7A4A22 55%, #3A2414 100%)',
-    title: 'Data & AI Delivery',
+    thumbGrad: 'radial-gradient(120% 120% at 15% 0%, rgba(28, 130, 141, 0.48), transparent 60%), linear-gradient(135deg, #104D54 0%, #072226 100%)',
+    thumbKickerColor: '#D7F2F5',
+    bg: '#0F3D44',
+    rightGrad: 'linear-gradient(135deg, #279CA8 0%, #1C828D 55%, #0F3D44 100%)',
+    title: 'Data and AI projects, delivered start to finish.',
     lead: 'Some organizations need one specialist. Others need a team that can take a project from the first conversation to production and stand behind the result. We do both.',
     primaryCta: { label: 'Explore Data & AI Delivery', href: '#data-ai-delivery' },
     secondaryCta: { label: 'Discuss your project', href: '#contact' },
   },
   {
     id: 'tech-debt-reduction',
-    label: '3 of 7: Tech Debt Reduction',
+    label: '3 of 8: Tech Debt Reduction',
     thumbKicker: 'SERVICE',
     thumbTitle: 'Tech Debt Reduction',
     thumbGrad: 'radial-gradient(120% 120% at 15% 0%, rgba(236, 72, 153, 0.38), transparent 60%), linear-gradient(135deg, #591C3B 0%, #240B18 100%)',
-    thumbKickerColor: '#FFE2BF',
+    thumbKickerColor: '#D7F2F5',
     bg: '#3A1C2C',
     rightGrad: 'linear-gradient(135deg, #B0698C 0%, #6E3150 55%, #3A1C2C 100%)',
-    title: 'Tech Debt Reduction',
+    title: 'Clear the debt that slows your data down.',
     lead: "Duplicate pipelines, unused reports and hard-coded logic make every change slow and risky. We fix what matters most and leave you with an environment that's easier to run and change.",
     primaryCta: { label: 'Explore Tech Debt Reduction', href: '#tech-debt-reduction' },
     secondaryCta: { label: 'Discuss your project', href: '#contact' },
   },
   {
     id: 'sap-programs',
-    label: '4 of 7: SAP Programs',
+    label: '4 of 8: SAP Programs',
     thumbKicker: 'TECHNOLOGY',
     thumbTitle: 'SAP Programs',
     thumbGrad: 'radial-gradient(120% 120% at 15% 0%, rgba(99, 102, 241, 0.42), transparent 60%), linear-gradient(135deg, #21366E 0%, #0D1630 100%)',
     thumbKickerColor: '#D7ECEA',
     bg: '#172238',
     rightGrad: 'linear-gradient(135deg, #4F74B8 0%, #2A3E66 55%, #172238 100%)',
-    title: 'SAP Programs',
+    title: 'SAP data, connected to everything else.',
     lead: 'SAP Business Data Cloud, SAP Datasphere, SAP Analytics Cloud, BW modernization and Joule, with your SAP data connected to the rest of your business.',
     primaryCta: { label: 'Explore SAP Programs', href: '#sap-programs' },
     secondaryCta: { label: 'Discuss your project', href: '#contact' },
   },
   {
     id: 'databricks',
-    label: '5 of 7: Databricks',
+    label: '5 of 8: Databricks',
     thumbKicker: 'TECHNOLOGY',
     thumbTitle: 'Databricks',
     thumbGrad: 'radial-gradient(120% 120% at 15% 0%, rgba(249, 115, 22, 0.42), transparent 60%), linear-gradient(135deg, #632515 0%, #290E08 100%)',
     thumbKickerColor: '#D7ECEA',
     bg: '#3D1A12',
     rightGrad: 'linear-gradient(135deg, #D86A3E 0%, #8A3520 55%, #3D1A12 100%)',
-    title: 'Databricks',
+    title: 'Databricks, built on solid engineering.',
     lead: 'Lakehouse architecture, reliable pipelines, Unity Catalog governance and AI on Databricks, including Genie for plain-language answers on governed data.',
     primaryCta: { label: 'Explore Databricks', href: '#databricks' },
     secondaryCta: { label: 'Discuss your project', href: '#contact' },
   },
   {
     id: 'azure-services',
-    label: '6 of 7: Azure Services',
+    label: '6 of 8: Azure Services',
     thumbKicker: 'TECHNOLOGY',
     thumbTitle: 'Azure Services',
     thumbGrad: 'radial-gradient(120% 120% at 15% 0%, rgba(14, 165, 233, 0.42), transparent 60%), linear-gradient(135deg, #134478 0%, #071C36 100%)',
     thumbKickerColor: '#D7ECEA',
     bg: '#0E2A47',
     rightGrad: 'linear-gradient(135deg, #3E8BD0 0%, #1D4E80 55%, #0E2A47 100%)',
-    title: 'Azure Services',
+    title: 'Data and AI on Microsoft Azure.',
     lead: 'Data integration, storage, analytics and AI on Microsoft Azure, including Microsoft Foundry, built to be secure and connected to the systems you already run.',
     primaryCta: { label: 'Explore Azure Services', href: '#azure-services' },
     secondaryCta: { label: 'Discuss your project', href: '#contact' },
   },
   {
     id: 'data-analytics',
-    label: '7 of 7: Data & Analytics',
+    label: '7 of 8: Data & Analytics',
     thumbKicker: 'TECHNOLOGY',
     thumbTitle: 'Data & Analytics',
     thumbGrad: 'radial-gradient(120% 120% at 15% 0%, rgba(16, 185, 129, 0.40), transparent 60%), linear-gradient(135deg, #164A32 0%, #081F15 100%)',
     thumbKickerColor: '#D7ECEA',
     bg: '#1C3A2A',
     rightGrad: 'linear-gradient(135deg, #CFA544 0%, #6E7A3A 50%, #1C3A2A 100%)',
-    title: 'Data & Analytics',
+    title: 'Reporting your teams can trust.',
     lead: 'Power BI and Microsoft Fabric reporting your teams can trust, built on semantic models that are ready for Copilot.',
     primaryCta: { label: 'Explore Data & Analytics', href: '#data-analytics' },
     secondaryCta: { label: 'Discuss your project', href: '#contact' },
+  },
+  {
+    id: 'resource-management',
+    label: '8 of 8: Resource Management',
+    thumbKicker: 'TALENT',
+    thumbTitle: 'Resource Management',
+    thumbGrad: 'radial-gradient(120% 120% at 15% 0%, rgba(28, 130, 141, 0.48), transparent 60%), linear-gradient(135deg, #124E57 0%, #071F24 100%)',
+    thumbKickerColor: '#D7F2F5',
+    bg: '#0F3D44',
+    rightGrad: 'linear-gradient(135deg, #1C828D 0%, #104D54 55%, #082429 100%)',
+    title: 'The right data and AI people, ready when you are.',
+    lead: 'Contract consultants, dedicated teams and contract-to-hire for enterprises and consulting firms, across data engineering, analytics, AI and enterprise platform roles.',
+    primaryCta: { label: 'Explore Resource Management', href: '#resource-management' },
+    secondaryCta: { label: 'Share your requirement', href: '#contact-talent' },
   },
 ];
 
@@ -130,11 +144,11 @@ function SlideGraphic({ id }: { id: string }) {
       return (
         <svg aria-hidden="true" className="svg-overlay" viewBox="0 0 800 780" preserveAspectRatio="xMidYMid slice" fill="none">
           <g className="hero-orbit-ring is-outer">
-            <circle cx="560" cy="340" r="245" stroke="#FDE6B8" strokeOpacity="0.24" strokeWidth="1.3" strokeDasharray="10 14" />
-            <circle cx="805" cy="340" r="5" fill="#F4B95A" fillOpacity="0.9" />
+            <circle cx="560" cy="340" r="245" stroke="#D7F2F5" strokeOpacity="0.24" strokeWidth="1.3" strokeDasharray="10 14" />
+            <circle cx="805" cy="340" r="5" fill="#5FD4DE" fillOpacity="0.9" />
           </g>
           <g className="hero-orbit-ring is-mid">
-            <circle cx="560" cy="340" r="165" stroke="#F4B95A" strokeOpacity="0.28" strokeWidth="1.3" />
+            <circle cx="560" cy="340" r="165" stroke="#5FD4DE" strokeOpacity="0.28" strokeWidth="1.3" />
             <circle cx="560" cy="175" r="4.5" fill="#FDE6B8" fillOpacity="0.9" />
           </g>
           <g className="hero-orbit-ring is-inner">
@@ -203,7 +217,7 @@ function SlideGraphic({ id }: { id: string }) {
         <svg aria-hidden="true" className="svg-overlay" viewBox="0 0 800 780" preserveAspectRatio="xMidYMid slice" fill="none">
           <g className="hero-svg-drift">
             <path d="M420 560 V440 M500 560 V340 M580 560 V400 M660 560 V280" stroke="#6EE7B7" strokeOpacity="0.28" strokeWidth="16" strokeLinecap="round" />
-            <path d="M400 390 L500 300 L580 350 L680 230" stroke="#FACC15" strokeOpacity="0.32" strokeWidth="1.8" />
+            <path d="M400 390 L500 300 L580 350 L680 230" stroke="#5FD4DE" strokeOpacity="0.32" strokeWidth="1.8" />
             <circle cx="680" cy="230" r="5" fill="#FDE047" fillOpacity="0.9" />
           </g>
           <g className="hero-orbit-ring is-mid">
@@ -289,15 +303,15 @@ export function HomePage() {
                       <svg viewBox="0 0 800 780" fill="none" preserveAspectRatio="xMidYMid slice">
                         <defs>
                           <radialGradient id="heroOrbGlow" cx="50%" cy="50%" r="50%">
-                            <stop offset="0%" stopColor="#F4B95A" stopOpacity="0.34" />
+                            <stop offset="0%" stopColor="#5FD4DE" stopOpacity="0.34" />
                             <stop offset="55%" stopColor="#2DD4BF" stopOpacity="0.14" />
                             <stop offset="100%" stopColor="#061418" stopOpacity="0" />
                           </radialGradient>
                         </defs>
                         <circle cx="540" cy="360" r="320" fill="url(#heroOrbGlow)" />
                         <g className="hero-orbit-ring is-outer">
-                          <circle cx="540" cy="360" r="280" stroke="#F4B95A" strokeOpacity="0.22" strokeWidth="1.2" strokeDasharray="8 14" />
-                          <circle cx="820" cy="360" r="5" fill="#F4B95A" fillOpacity="0.85" />
+                          <circle cx="540" cy="360" r="280" stroke="#5FD4DE" strokeOpacity="0.22" strokeWidth="1.2" strokeDasharray="8 14" />
+                          <circle cx="820" cy="360" r="5" fill="#5FD4DE" fillOpacity="0.85" />
                           <circle cx="260" cy="360" r="4" fill="#2DD4BF" fillOpacity="0.8" />
                         </g>
                         <g className="hero-orbit-ring is-mid">
@@ -307,7 +321,7 @@ export function HomePage() {
                         </g>
                         <g className="hero-orbit-ring is-inner">
                           <circle cx="540" cy="360" r="130" stroke="#FDE6B8" strokeOpacity="0.24" strokeWidth="1.2" />
-                          <circle cx="670" cy="360" r="3.5" fill="#F4B95A" fillOpacity="0.9" />
+                          <circle cx="670" cy="360" r="3.5" fill="#5FD4DE" fillOpacity="0.9" />
                         </g>
                       </svg>
                     </div>
@@ -418,11 +432,11 @@ export function HomePage() {
         </div>
       </header>
 
-      {/* TWO WAYS TO WORK WITH US */}
+      {/* THREE WAYS TO WORK WITH US */}
       <section className="section bg-sand">
         <div className="container section-stack">
-          <h2 className="h2">Two ways to work with us</h2>
-          <div className="two-ways-grid">
+          <h2 className="h2">Three ways to work with us</h2>
+          <div className="two-ways-grid three-ways-grid">
             <div className="way-card">
               <div className="icon-chip way-chip-lg">
                 <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
@@ -448,6 +462,19 @@ export function HomePage() {
               </p>
               <a href="#partner" className="way-card-link">
                 Partner options <ArrowRight />
+              </a>
+            </div>
+
+            <div className="way-card">
+              <div className="icon-chip way-chip-lg">
+                <Icon name="users" size={24} />
+              </div>
+              <h3>For teams that need people</h3>
+              <p>
+                You need data, analytics or AI professionals on your project. We provide contract consultants, dedicated teams or contract-to-hire, screened by our senior people.
+              </p>
+              <a href="#resource-management" className="way-card-link">
+                Resource Management <ArrowRight />
               </a>
             </div>
           </div>
@@ -665,10 +692,10 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* WHY WORK WITH AIKYANIX CORE */}
+      {/* WHY WORK WITH TASHIKA TEK */}
       <section className="section bg-sand">
         <div className="container section-stack section-stack-lg">
-          <h2 className="h2 center-text">Why work with Aikyanix Core</h2>
+          <h2 className="h2 center-text">Why work with Tashika Tek</h2>
           <div className="why-bento">
             {[
               {
@@ -722,6 +749,59 @@ export function HomePage() {
         </div>
       </section>
 
+      {/* RESOURCE MANAGEMENT BAND */}
+      <section className="section bg-cream">
+        <div className="container">
+          <div className="partner-band">
+            <div className="partner-band-copy">
+              <h2>The right data and AI people, ready when you are.</h2>
+              <p>
+                We provide experienced data engineering, analytics, AI and enterprise platform professionals to enterprises and consulting firms, as contract consultants, dedicated teams or contract-to-hire.
+              </p>
+            </div>
+            <div className="btn-row">
+              <a href="#resource-management" className="btn-partner-cream">
+                Explore Resource Management <ArrowRight />
+              </a>
+              <a href="#contact-talent" className="btn btn-ghost">
+                Share your requirement
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* GLOBAL DELIVERY */}
+      <section className="section bg-teal">
+        <div className="container split">
+          <div>
+            <p className="eyebrow on-dark">Global delivery</p>
+            <h2 className="h2">Delivered from Hyderabad. Trusted across time zones.</h2>
+            <p className="lead">
+              From our delivery centre in Hyderabad, we work with clients and partners across North America, Europe, the Middle East and Asia Pacific, aligning to their working hours, with onsite support where it is needed and offshore delivery where it makes sense.
+            </p>
+            <div className="btn-row">
+              <a href="#about" className="btn btn-sand">
+                About us <ArrowRight />
+              </a>
+              <a href="#contact" className="btn btn-ghost">
+                Contact us
+              </a>
+            </div>
+          </div>
+          <div className="photo-box photo-box-md">
+            <SkeletonImage
+              src="images/global-reach.jpg"
+              alt="Tashika Tek Hyderabad delivery centre and global client support"
+              tone="dark"
+              loading="lazy"
+              decoding="async"
+              className="photo-cover"
+            />
+          </div>
+        </div>
+      </section>
+
       {/* PARTNER BAND */}
       <section className="partner-band-sec">
         <div className="container">
@@ -760,7 +840,7 @@ export function HomePage() {
               {
                 img: 'images/illustrator_3.svg',
                 alt: 'Specialist consultants rebuilding a client reporting layer',
-                text: 'A consulting firm adds two Aikyanix Core consultants to rebuild a client’s reporting layer under its own project lead.',
+                text: 'A consulting firm adds two Tashika Tek consultants to rebuild a client’s reporting layer under its own project lead.',
               },
             ].map((ex, idx) => (
               <div

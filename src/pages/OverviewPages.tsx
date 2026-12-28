@@ -14,25 +14,25 @@ export function AboutPage() {
     <>
       <PageHero
         currentRoute="about"
-        heroBg="#F6EFE4"
+        heroBg="#071417"
         light
         crumbs={[{ label: 'Home', href: '#home' }]}
         title="Experienced people, working as one team."
-        lead="Aikyanix Core was formed by data professionals who had spent years delivering analytics, data engineering and platform work in enterprise environments. They wanted to do that work closer to the client, with clear ownership and no layers between the people asking the questions and the people building the answers."
+        lead="Tashika Tek Software Solutions is the Hyderabad delivery company of a data and AI consulting team that spent years delivering analytics, data engineering and platform work in enterprise environments. We work with clients and partners around the world, and they get the same people and the same standards wherever they are."
         actions={
           <>
             <a className="btn btn-sand" href="#contact">
               Start a conversation <ArrowRight />
             </a>
-            <a className="btn btn-ghost" href="#partner">
-              Partner with us
+            <a className="btn btn-ghost" href="#careers">
+              Join our team
             </a>
           </>
         }
         visual={
           <HeroMedia
             src="images/about-team.jpg"
-            alt="Aikyanix Core senior data consultants collaborating in studio"
+            alt="Tashika Tek senior data consultants collaborating in studio"
           />
         }
       />
@@ -72,7 +72,7 @@ export function AboutPage() {
           <div className="name-grid">
             <div>
               <h2 className="h2">
-                Aikyanix comes from <span className="name-accent">aikya</span>, a Sanskrit word meaning oneness, unity and harmony.
+                Tashika Tek is built around <span className="name-accent">unity</span>, clarity and shared ownership.
               </h2>
             </div>
             <div className="name-cards">
@@ -94,7 +94,7 @@ export function AboutPage() {
           <div className="sec-head">
             <h2 className="h2">The experience we bring</h2>
             <p className="lead">
-              Our people have built their experience in these areas in earlier roles with consulting firms, enterprises and delivery teams, before Aikyanix Core was formed. We bring that judgment to every engagement, along with a steady investment in learning newer platforms and AI tools as they mature.
+              Our people have built their experience in these areas in earlier roles with consulting firms, enterprises and delivery teams, before Tashika Tek was formed. We bring that judgment to every engagement, along with a steady investment in learning newer platforms and AI tools as they mature.
             </p>
           </div>
           <ul className="chips chips-xl">
@@ -143,7 +143,7 @@ export function AboutPage() {
               <div className="sec-head">
                 <h2 className="h2">Where we’re headed</h2>
                 <p className="lead">
-                  We’re building Aikyanix Core to grow through repeat work and referrals: clients who come back and partners who bring us into their next project. We’re based in the United States and plan to support clients in more regions as we grow.
+                  We’re building Tashika Tek to grow through repeat work and referrals: clients who come back and partners who bring us into their next project. We’re based in Hyderabad and plan to support clients in more regions as we grow.
                 </p>
               </div>
             </div>
@@ -151,7 +151,7 @@ export function AboutPage() {
               <div className="photo-box photo-box-md">
                 <SkeletonImage
                   src="images/global-reach.jpg"
-                  alt="Aikyanix Core US delivery and global client support"
+                  alt="Tashika Tek US delivery and global client support"
                   tone="light"
                   loading="lazy"
                   decoding="async"
@@ -211,15 +211,11 @@ export function AboutPage() {
             <div>
               <h3>Join us</h3>
               <p>
-                We’re always glad to hear from experienced data engineers, analysts and architects. Write to us at{' '}
-                <a href="mailto:careers@aikyanixcore.com">
-                  careers@aikyanixcore.com
-                </a>
-                .
+                We’re always glad to hear from experienced data engineers, SAP consultants, analysts and architects, and from graduates who want to build a career in data and AI.
               </p>
             </div>
-            <a className="btn btn-accent" href="mailto:careers@aikyanixcore.com">
-              Get in touch <ArrowRight />
+            <a className="btn btn-accent" href="#careers">
+              See open roles <ArrowRight />
             </a>
           </div>
         </div>
@@ -280,7 +276,7 @@ export function ServicesOverviewPage() {
     <>
       <PageHero
         currentRoute="services"
-        heroBg="#2A1A12"
+        heroBg="#0C2024"
         crumbs={[{ label: 'Home', href: '#home' }]}
         title="Data, analytics and AI services"
         lead="We cover the full data lifecycle: deciding what to build, building it, and keeping it reliable. Start with one area or combine several. Either way, the same experienced team carries the work through."
@@ -388,6 +384,11 @@ export function ServicesOverviewPage() {
                   <td>Your team is stretched or missing a skill.</td>
                 </tr>
                 <tr>
+                  <th scope="row">Resource Management</th>
+                  <td>We provide data, analytics and AI professionals on contract, as a dedicated team or contract-to-hire.</td>
+                  <td>You need the right people on your project quickly.</td>
+                </tr>
+                <tr>
                   <th scope="row">Ongoing support</th>
                   <td>Monitoring, fixes and improvements after go-live.</td>
                   <td>A platform needs to stay healthy after launch.</td>
@@ -422,11 +423,11 @@ export function PartnerPage() {
     <>
       <PageHero
         currentRoute="partner"
-        heroBg="#4A2A14"
+        heroBg="#123C42"
         crumbs={[{ label: 'Home', href: '#home' }]}
         tag={{ label: 'For consulting firms and systems integrators', variant: 'plain' }}
         title="A dependable delivery partner for consulting firms."
-        lead="You’ve won the work, or you’re about to. Aikyanix Core gives consultancies, systems integrators and service providers experienced data, analytics and AI specialists who deliver to your standards and protect your client relationship."
+        lead="You’ve won the work, or you’re about to. Tashika Tek gives consultancies, systems integrators and service providers experienced data, analytics and AI specialists who deliver to your standards and protect your client relationship."
         actions={
           <a className="btn btn-sand" href="#contact-partner">
             Discuss a partner opportunity <ArrowRight />
@@ -646,8 +647,8 @@ export function PartnerPage() {
   );
 }
 
-export function ContactPage({ isPartner = false }: { isPartner?: boolean }) {
-  const [who, setWho] = useState<'org' | 'partner'>(isPartner ? 'partner' : 'org');
+export function ContactPage({ initialMode = 'org' }: { initialMode?: 'org' | 'partner' | 'talent' }) {
+  const [who, setWho] = useState<'org' | 'partner' | 'talent'>(initialMode);
   const [consent, setConsent] = useState(false);
   const [selectedHelps, setSelectedHelps] = useState<string[]>([]);
   const [timeline, setTimeline] = useState('Just exploring');
@@ -656,8 +657,8 @@ export function ContactPage({ isPartner = false }: { isPartner?: boolean }) {
   const [statusMsg, setStatusMsg] = useState('');
 
   useEffect(() => {
-    setWho(isPartner ? 'partner' : 'org');
-  }, [isPartner]);
+    setWho(initialMode);
+  }, [initialMode]);
 
   const toggleHelp = (opt: string, next: boolean) => {
     setSelectedHelps((prev) => (next ? [...prev, opt] : prev.filter((item) => item !== opt)));
@@ -678,30 +679,26 @@ export function ContactPage({ isPartner = false }: { isPartner?: boolean }) {
   };
 
   const helpOptions = [
-    'Data & AI delivery',
-    'Tech debt reduction',
-    'Strategy & architecture',
-    'Data engineering & integration',
-    'Platforms & modernization',
-    'Analytics, BI & planning',
-    'AI & machine learning',
-    'Governance, quality & support',
-    'SAP',
+    'Data & AI Delivery',
+    'Tech Debt Reduction',
+    'SAP Programs',
     'Databricks',
     'Azure',
     'Power BI & Fabric',
-    'AI & agents',
-    'Not sure yet',
+    'AI & Agents',
+    'Resource Management',
+    'Partnership',
+    'Careers',
   ];
 
   return (
     <>
       <PageHero
-        currentRoute={isPartner ? 'contact-partner' : 'contact'}
+        currentRoute={who === 'partner' ? 'contact-partner' : who === 'talent' ? 'contact-talent' : 'contact'}
         heroBg="#0B3036"
         crumbs={[{ label: 'Home', href: '#home' }]}
         title="Start a conversation."
-        lead="Tell us what you’re working on. Whether you’re planning a project or looking for a delivery partner, we’ll reply within 2 business days."
+        lead="Tell us what you’re working on. Whether you’re planning a project, looking for a delivery partner or need people on your team, we’ll reply within 2 business days."
       />
 
       <section className="section bg-sand">
@@ -714,10 +711,11 @@ export function ContactPage({ isPartner = false }: { isPartner?: boolean }) {
                   fullWidth
                   label="Who are you"
                   value={who}
-                  onValueChange={(v) => setWho(v as 'org' | 'partner')}
+                  onValueChange={(v) => setWho(v as 'org' | 'partner' | 'talent')}
                   options={[
                     { value: 'org', label: 'An organization' },
                     { value: 'partner', label: 'A consulting or delivery partner' },
+                    { value: 'talent', label: 'Looking for talent' },
                   ]}
                 />
               </fieldset>
@@ -737,7 +735,7 @@ export function ContactPage({ isPartner = false }: { isPartner?: boolean }) {
                   name="timeline"
                   value={timeline}
                   onValueChange={setTimeline}
-                  options={['Just exploring', 'Within 3 months', 'Within 1 month', 'Already underway']}
+                  options={['Just exploring', 'Within a month', '1 to 3 months', '3 months or more']}
                 />
               </div>
 
@@ -775,14 +773,14 @@ export function ContactPage({ isPartner = false }: { isPartner?: boolean }) {
                 name="message"
                 rows={5}
                 required
-                placeholder="Tell us briefly about your project or opportunity."
+                placeholder="Tell us about your project, partnership or resource need"
               />
 
               <div className="arc-consent-row">
                 <ArcCheckbox
                   checked={consent}
                   onCheckedChange={(val) => setConsent(val === true)}
-                  label="I agree to Aikyanix Core storing my details to respond to this enquiry, as described in the Privacy Policy."
+                  label="I agree to Tashika Tek storing my details to respond to this enquiry, as described in the Privacy Policy."
                 />
                 <a href="#legal" className="legal-link">
                   Read Privacy Policy
@@ -809,7 +807,7 @@ export function ContactPage({ isPartner = false }: { isPartner?: boolean }) {
                   <span className="icon-chip">
                     <Icon name="mail" />
                   </span>
-                  <a href="mailto:hello@aikyanixcore.com">hello@aikyanixcore.com</a>
+                  <a href="mailto:hello@tashikatek.com">hello@tashikatek.com</a>
                 </li>
                 <li>
                   <span className="icon-chip">
@@ -821,13 +819,23 @@ export function ContactPage({ isPartner = false }: { isPartner?: boolean }) {
                   <span className="icon-chip">
                     <Icon name="pin" />
                   </span>
-                  <span>Austin, Texas · United States</span>
+                  <span>
+                    Tashika Tek, India office. 5th Floor, Manjeera Trinity Corporate, KPHB, Hyderabad, Telangana.{' '}
+                    <a
+                      className="text-link"
+                      href="https://maps.google.com/?q=Manjeera+Trinity+Corporate+KPHB+Hyderabad"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      Get directions
+                    </a>
+                  </span>
                 </li>
                 <li>
                   <span className="icon-chip">
                     <Icon name="link" />
                   </span>
-                  <span>linkedin.com/company/aikyanix-core</span>
+                  <span>linkedin.com/company/tashika-tek</span>
                 </li>
               </ul>
 
@@ -867,7 +875,7 @@ export function LegalPage() {
     <>
       <PageHero
         currentRoute="legal"
-        heroBg="#2A1A12"
+        heroBg="#0C2024"
         crumbs={[{ label: 'Home', href: '#home' }]}
         title="Privacy Policy and Terms of Use"
         lead="Privacy Policy and Terms of Use."
@@ -877,15 +885,15 @@ export function LegalPage() {
           <div className="statement legal-doc">
             <h2 className="h2">Privacy Policy</h2>
             <p className="legal-copy">
-              Aikyanix Core LLC collects only the contact details you voluntarily submit through our enquiry form (such as your name, work email, company, and project notes) solely to respond to your request and discuss potential services or partnerships. We do not sell, rent, or trade your personal information to third parties. To request access to, correction of, or deletion of your contact details, email{' '}
-              <a href="mailto:hello@aikyanixcore.com" className="legal-link">
-                hello@aikyanixcore.com
+              Tashika Tek Software Solutions collects only the contact details you voluntarily submit through our enquiry form (such as your name, work email, company, and project notes) solely to respond to your request and discuss potential services, partnerships or talent requirements, in accordance with India’s Digital Personal Data Protection Act, 2023. We do not sell, rent, or trade your personal information to third parties. To request access to, correction of, or deletion of your contact details, email{' '}
+              <a href="mailto:hello@tashikatek.com" className="legal-link">
+                hello@tashikatek.com
               </a>
               .
             </p>
             <h2 className="h2 mt">Terms of Use</h2>
             <p className="legal-copy">
-              The information on this website is provided by Aikyanix Core LLC for general informational purposes and does not constitute a binding commercial offer or technical guarantee. References to SAP, Databricks, Microsoft Azure, Power BI, and Microsoft Fabric reflect our team’s hands-on experience and do not imply an official vendor partnership unless explicitly stated. All site content and trademarks remain the property of their respective owners.
+              The information on this website is provided by Tashika Tek Software Solutions for general informational purposes and does not constitute a binding commercial offer or technical guarantee. References to SAP, Databricks, Microsoft Azure, Power BI, and Microsoft Fabric reflect our team’s hands-on experience and do not imply an official vendor partnership unless explicitly stated. Product names and trademarks remain the property of their respective owners.
             </p>
           </div>
         </div>
@@ -901,12 +909,17 @@ export function NotFoundPage() {
         currentRoute="not-found"
         heroBg="#0B3036"
         centered
-        title="Page not found"
-        lead="The page you requested isn’t here. Use the navigation above or return to the homepage."
+        title="We can’t find that page."
+        lead="It may have moved, or the link may be out of date."
         actions={
-          <a className="btn btn-sand" href="#home">
-            Back to Home <ArrowRight />
-          </a>
+          <>
+            <a className="btn btn-sand" href="#home">
+              Go to the homepage <ArrowRight />
+            </a>
+            <a className="btn btn-ghost" href="#contact">
+              Contact us
+            </a>
+          </>
         }
       />
     </>

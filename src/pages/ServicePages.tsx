@@ -18,7 +18,7 @@ export function DataAiDeliveryPage() {
     <>
       <PageHero
         currentRoute="data-ai-delivery"
-        heroBg="#3A2414"
+        heroBg="#0F3D44"
         crumbs={[{ label: 'Home', href: '#home' }, { label: 'Services', href: '#services' }]}
         title="Data and AI projects, delivered from start to finish."
         lead="Some organizations need one specialist. Others need a team that can take a project from the first conversation to production and stand behind the result. We do both, with experienced people, a clear delivery approach and direct communication throughout."
@@ -166,7 +166,7 @@ export function DataAiDeliveryPage() {
               <h3>What this can look like</h3>
               <span className="ex-label">Illustrative scenario, not a client project</span>
               <p>
-                A mid-sized company needs a new finance reporting platform, but its IT team is fully booked. Aikyanix Core takes the project from requirements to go-live in short delivery cycles with weekly status updates, then hands over with documentation and training.
+                A mid-sized company needs a new finance reporting platform, but its IT team is fully booked. Tashika Tek takes the project from requirements to go-live in short delivery cycles with weekly status updates, then hands over with documentation and training.
               </p>
             </div>
           </div>
@@ -1224,7 +1224,7 @@ export function DataGovernanceSupportPage() {
     <>
       <PageHero
         currentRoute="data-governance-quality-support"
-        heroBg="#2A1A12"
+        heroBg="#0C2024"
         crumbs={[{ label: 'Home', href: '#home' }, { label: 'Services', href: '#services' }]}
         title="Keep your data accurate, secure and running well."
         lead="Building a platform is the start. Keeping it trustworthy takes clear ownership, quality checks, sensible access rules and someone watching performance. We set these up and can stay on to support them."

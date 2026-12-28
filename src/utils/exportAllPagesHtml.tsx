@@ -163,7 +163,7 @@ function serializePageToSvgGroup(
         const x = Math.round(rect.left - frameRect.left);
         const y = Math.round(rect.top - frameRect.top + fontSize * 0.85);
         out.push(
-          `<text x="${x}" y="${y}" fill="${textColor.hex}" fill-opacity="${textColor.opacity}" font-family="Geist, Inter, sans-serif" font-size="${fontSize}" font-weight="${fontWeight}">${escXml(rawText)}</text>`
+          `<text x="${x}" y="${y}" fill="${textColor.hex}" fill-opacity="${textColor.opacity}" font-family="'Public Sans', sans-serif" font-size="${fontSize}" font-weight="${fontWeight}">${escXml(rawText)}</text>`
         );
       } else {
         // Exact browser line-break extraction via DOM Range
@@ -209,7 +209,7 @@ function serializePageToSvgGroup(
           const x = Math.round(ln.left - frameRect.left);
           const y = Math.round(ln.top - frameRect.top + fontSize * 0.85);
           out.push(
-            `<text x="${x}" y="${y}" fill="${textColor.hex}" fill-opacity="${textColor.opacity}" font-family="Geist, Inter, sans-serif" font-size="${fontSize}" font-weight="${fontWeight}">${escXml(ln.text)}</text>`
+            `<text x="${x}" y="${y}" fill="${textColor.hex}" fill-opacity="${textColor.opacity}" font-family="'Public Sans', sans-serif" font-size="${fontSize}" font-weight="${fontWeight}">${escXml(ln.text)}</text>`
           );
         }
       }

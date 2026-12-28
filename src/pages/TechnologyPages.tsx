@@ -878,7 +878,7 @@ export function AiAgentsPage() {
     <>
       <PageHero
         currentRoute="ai-agents"
-        heroBg="#22160F"
+        heroBg="#0C2024"
         crumbs={[{ label: 'Home', href: '#home' }, { label: 'Technology', href: '#technology' }]}
         title="AI assistants and agents that work with your business data."
         lead="AI is moving from answering questions to getting work done. We help you design, build and govern AI assistants and agents that work with your own data and systems across SAP, Databricks and Microsoft, starting with use cases where the value is clear."

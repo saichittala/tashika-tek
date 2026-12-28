@@ -58,24 +58,24 @@
   --shadow-resting: 0 1px 2px oklch(0% 0 0 / .035);
   --shadow-raised: 0 6px 18px oklch(0% 0 0 / .065), 0 1px 3px oklch(0% 0 0 / .035);
   --shadow-floating: 0 20px 48px oklch(0% 0 0 / .105), 0 3px 10px oklch(0% 0 0 / .045);
-  /* Brand gradient: soft lavender to warm peach. Light enough for dark text (--arc-gradient-foreground, >12:1). */
-  --arc-gradient-from: oklch(90% .045 300);
-  --arc-gradient-to: oklch(92% .045 65);
+  /* Brand gradient: soft ice-teal to pale cyan. Light enough for dark text (--arc-gradient-foreground, >12:1). */
+  --arc-gradient-from: oklch(91% .04 195);
+  --arc-gradient-to: oklch(93% .035 182);
   --arc-gradient: linear-gradient(100deg, var(--arc-gradient-from), var(--arc-gradient-to));
-  --arc-gradient-foreground: oklch(22% .01 300);
+  --arc-gradient-foreground: oklch(22% .02 195);
   /* Faint wash for backgrounds and tinted panels. */
-  --arc-gradient-soft: linear-gradient(135deg, oklch(97.5% .016 300), oklch(98% .016 65));
+  --arc-gradient-soft: linear-gradient(135deg, oklch(97.5% .014 195), oklch(98% .012 182));
   /* Hairline borders and rules. */
-  --arc-gradient-line: linear-gradient(100deg, oklch(83% .06 300), oklch(86% .06 65));
+  --arc-gradient-line: linear-gradient(100deg, oklch(83% .055 195), oklch(86% .05 182));
   /* Text-safe stops for gradient text and small marks (>4.5:1 on the surface). */
-  --arc-gradient-ink: linear-gradient(100deg, oklch(47% .1 300), oklch(50% .09 55));
+  --arc-gradient-ink: linear-gradient(100deg, oklch(48% .09 195), oklch(44% .085 182));
   --space-1: .25rem; --space-2: .5rem; --space-3: .75rem; --space-4: 1rem;
   --space-5: 1.125rem; --space-6: 1.25rem; --space-8: 1.5rem; --space-10: 2rem;
   --space-12: 2.5rem; --space-16: 3rem; --space-20: 3.5rem; --space-24: 4rem;
   --radius-control: .875rem; --radius-panel: 1.25rem; --radius-surface: 1.5rem; --radius-pill: 9999px;
   --control-height-sm: 2rem; --control-height-md: 2.5rem; --control-height-lg: 2.75rem;
-  --font-display: var(--font-geist, "Geist Variable"), sans-serif;
-  --font-body: var(--font-inter, "Inter Variable"), sans-serif;
+  --font-display: 'Public Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'Public Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --text-xs: .75rem; --text-sm: .8125rem; --text-base: .9375rem; --text-lg: 1.0625rem;
   --text-xl: 1.25rem; --text-2xl: 1.375rem; --text-3xl: 1.75rem;
   --text-4xl: 2.125rem; --text-5xl: 2.5rem;
@@ -117,11 +117,11 @@
   --surface-raised: oklch(24% 0 0);
   /* Keep muted surfaces and hover states distinct from the base surface in dark mode. */
   --surface-muted: oklch(26% 0 0);
-  --foreground: oklch(96% 0 0);
-  --text-secondary: oklch(77% 0 0);
-  --text-muted: oklch(64% 0 0);
-  --border: oklch(29% 0 0);
-  --border-subtle: oklch(25% 0 0);
+  --foreground: #e2e2e2;
+  --text-secondary: #c8c8c8;
+  --text-muted: #a2a2a2;
+  --border: #e2e2e218;
+  --border-subtle: #e2e2e218;
   --border-strong: oklch(40% 0 0);
   --focus-ring: transparent;
   --accent: oklch(80% 0 0);
@@ -158,6 +158,7 @@
   --arc-gradient-ink: linear-gradient(100deg, oklch(82% .07 300), oklch(86% .065 70));
 }
 
+:root[data-accent="brand"] { --accent: #1c828d; --accent-strong: #156b75; --accent-subtle: rgb(28 130 141 / .14); --accent-foreground: #f0f7f7; }
 :root[data-accent="neutral"] { --accent: oklch(33% 0 0); --accent-strong: oklch(24% 0 0); --accent-subtle: oklch(33% 0 0 / .1); }
 :root[data-accent="violet"] { --accent: #7747ff; --accent-strong: #5528ce; --accent-subtle: rgb(119 71 255 / .13); }
 :root[data-accent="blue"] { --accent: #0562ef; --accent-strong: #074db7; --accent-subtle: rgb(5 98 239 / .12); }
@@ -166,6 +167,7 @@
 :root[data-accent="orange"] { --accent: #f48120; --accent-strong: #aa4700; --accent-subtle: rgb(244 129 32 / .13); --accent-foreground: #17130f; }
 :root[data-accent="coral"] { --accent: #f15f55; --accent-strong: #b92c27; --accent-subtle: rgb(241 95 85 / .14); --accent-foreground: #21110f; }
 :root[data-accent="rose"] { --accent: #ed4e9d; --accent-strong: #ae2570; --accent-subtle: rgb(237 78 157 / .14); --accent-foreground: #250f1b; }
+:root[data-theme="dark"][data-accent="brand"] { --accent: #5fd4de; --accent-strong: #9ce0e6; --accent-subtle: rgb(28 130 141 / .24); }
 :root[data-theme="dark"][data-accent="neutral"] { --accent: oklch(80% 0 0); --accent-strong: oklch(91% 0 0); --accent-subtle: oklch(80% 0 0 / .13); }
 :root[data-theme="dark"][data-accent="violet"] { --accent: #a78bff; --accent-strong: #c7b7ff; --accent-subtle: rgb(119 71 255 / .22); }
 :root[data-theme="dark"][data-accent="blue"] { --accent: #6ba3ff; --accent-strong: #a4c7ff; --accent-subtle: rgb(5 98 239 / .22); }
@@ -177,6 +179,7 @@
 
 /* Selection control fills per accent. Light: the accent, deepened slightly where a white thumb needs it. Dark: a mid tone instead of the pastel
    text accent, so white thumbs and checks keep contrast without a neon track. Amber keeps a dark glyph because white on yellow washes out. */
+:root[data-accent="brand"] { --control-on: #1c828d; --control-thumb-on: #fff; --control-glyph: #fff; }
 :root[data-accent="neutral"] { --control-on: oklch(23% 0 0); --control-thumb-on: oklch(100% 0 0); --control-glyph: oklch(100% 0 0); }
 :root[data-accent="violet"] { --control-on: #7747ff; --control-thumb-on: #fff; --control-glyph: #fff; }
 :root[data-accent="blue"] { --control-on: #0562ef; --control-thumb-on: #fff; --control-glyph: #fff; }

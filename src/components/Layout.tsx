@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { SkeletonImage } from './Skeleton';
 import {
+  Briefcase,
   BarChart3,
   Bot,
   Brain,
@@ -18,6 +19,7 @@ import {
   Server,
   ShieldCheck,
   Sparkles,
+  Users,
   Wrench,
   X,
 } from 'lucide-react';
@@ -46,11 +48,14 @@ export const ROUTE_GROUPS: Record<string, string[]> = {
     'ai-agents',
   ],
   partner: ['partner'],
+  'resource-management': ['resource-management'],
+  careers: ['careers'],
   about: ['about'],
-  contact: ['contact', 'contact-partner'],
+  contact: ['contact', 'contact-partner', 'contact-talent'],
 };
 
 function getActiveGroup(route: string): string {
+  if (route.startsWith('careers/')) return 'careers';
   for (const [group, list] of Object.entries(ROUTE_GROUPS)) {
     if (list.includes(route)) return group;
   }
@@ -76,15 +81,30 @@ const ROUTE_LABELS: Record<string, string> = {
   'data-analytics': 'Data & Analytics',
   'ai-agents': 'AI & Agents',
   partner: 'Partner With Us',
+  'resource-management': 'Resource Management',
+  careers: 'Careers',
   contact: 'Contact',
   'contact-partner': 'Partner Inquiry',
+  'contact-talent': 'Resource Requirement',
   legal: 'Privacy Policy & Terms',
+  'privacy-policy': 'Privacy Policy',
+  'terms-of-use': 'Terms of Use',
 };
 
 function getFooterCrumbs(route: string): Crumb[] {
   const r = route || 'home';
   if (r === 'home') return [];
   const crumbs: Crumb[] = [{ label: 'Home', href: '#home' }];
+  if (r.startsWith('careers/')) {
+    crumbs.push({ label: 'Careers', href: '#careers' });
+    const slug = r.replace(/^careers\//, '');
+    const label = slug
+      .split('-')
+      .map((w) => (w === 'ai' || w === 'bi' || w === 'sap' ? w.toUpperCase() : w.charAt(0).toUpperCase() + w.slice(1)))
+      .join(' ');
+    crumbs.push({ label });
+    return crumbs;
+  }
   const group = getActiveGroup(r);
   if (group === 'services' && r !== 'services') {
     crumbs.push({ label: 'Services', href: '#services' });
@@ -154,9 +174,14 @@ export function SiteNav({ currentRoute }: { currentRoute: string }) {
       className={`site-nav${open ? ' is-open' : ''}`}
       onMouseLeave={() => setOpenMenu(null)}
     >
-      <a href="#home" className="nav-brand">
-        <LogoMark width={38} height={36} />
-        <span className="nav-brand-text">AIKYANIX CORE</span>
+      <a href="#home" className="nav-brand" aria-label="Tashika Tek home">
+        <img
+          src="/logo/Frame%201000002669.svg"
+          alt="Tashika Tek"
+          width={194}
+          height={32}
+          className="nav-logo-img"
+        />
       </a>
       <ArcButton
         type="button"
@@ -213,7 +238,7 @@ export function SiteNav({ currentRoute }: { currentRoute: string }) {
                         <ItemIcon size={15} className="nav-dropdown-item-icon" aria-hidden="true" />
                         <span>{item.label}</span>
                         {item.featured && (
-                          <ArcBadge pill size="sm" color="amber">
+                          <ArcBadge pill size="sm" color="teal">
                             Core
                           </ArcBadge>
                         )}
@@ -276,9 +301,17 @@ export function SiteNav({ currentRoute }: { currentRoute: string }) {
           )}
         </div>
 
+        <a href="#resource-management" className="nav-top-link" aria-current={activeGroup === 'resource-management' ? 'page' : undefined}>
+          <Users size={16} aria-hidden="true" />
+          <span>Resource Management</span>
+        </a>
         <a href="#partner" className="nav-top-link" aria-current={activeGroup === 'partner' ? 'page' : undefined}>
           <Handshake size={16} aria-hidden="true" />
           <span>Partner With Us</span>
+        </a>
+        <a href="#careers" className="nav-top-link" aria-current={activeGroup === 'careers' ? 'page' : undefined}>
+          <Briefcase size={16} aria-hidden="true" />
+          <span>Careers</span>
         </a>
         <a href="#about" className="nav-top-link" aria-current={activeGroup === 'about' ? 'page' : undefined}>
           <Info size={16} aria-hidden="true" />
@@ -294,7 +327,7 @@ export function SiteNav({ currentRoute }: { currentRoute: string }) {
           className="btn btn-accent nav-mobile-cta"
           onClick={() => setOpen(false)}
         >
-          <span>Start a conversation</span>
+          <span>Talk to an expert</span>
           <ArrowRight size={16} />
         </a>
       </div>
@@ -307,7 +340,7 @@ export function SiteNav({ currentRoute }: { currentRoute: string }) {
           window.location.hash = '#contact';
         }}
       >
-        Start a conversation
+        Talk to an expert
       </ArcButton>
     </nav>
   );
@@ -322,7 +355,7 @@ export interface CTATileProps {
 
 export function CTATile({
   heading = 'Tell us what you’re working on.',
-  body = 'Share a few details about your project or partnership need. We’ll reply within 2 business days with next steps, or an honest view if we’re not the right fit.',
+  body = 'Share a few details about your project, partnership or resource need. We’ll reply within 2 business days with next steps, or an honest view if we’re not the right fit.',
   buttonLabel = 'Start a conversation',
   buttonHref = '#contact',
 }: CTATileProps) {
@@ -361,16 +394,21 @@ export function SiteFooter() {
     <footer className="site-footer">
       <div className="footer-shell">
         <div className="container">
-          <div className="footer-grid">
+          <div className="footer-grid footer-grid-5">
             <div className="footer-brand-col">
               <div className="footer-brand-row">
-                <LogoMark width={34} height={32} />
-                <span className="footer-brand-name">AIKYANIX CORE</span>
+                <img
+                  src="/logo/Frame%201000002669.svg"
+                  alt="Tashika Tek"
+                  width={194}
+                  height={32}
+                  className="footer-logo-img"
+                />
               </div>
               <p className="footer-brand-desc">
-                Enabling business transformation through data, analytics, AI and SAP expertise. We help organizations connect data, modernize technology and turn information into meaningful business insights.
+                Tashika Tek helps organizations design, build and support the data platforms, reporting and AI their business runs on, and provides the specialists their projects need. Hyderabad, India. Delivering for clients worldwide.
               </p>
-              <span className="footer-brand-meta">Austin, TX · hello@aikyanixcore.com</span>
+              <span className="footer-brand-meta">Hyderabad, India · hello@tashikatek.com</span>
             </div>
 
             <div>
@@ -388,24 +426,32 @@ export function SiteFooter() {
             </div>
 
             <div>
-              <h3 className="footer-heading">Technology &amp; Company</h3>
+              <h3 className="footer-heading">Technology</h3>
               <ul className="footer-links">
                 <li><a href="#sap-programs">SAP Programs</a></li>
                 <li><a href="#databricks">Databricks</a></li>
                 <li><a href="#azure-services">Azure Services</a></li>
                 <li><a href="#data-analytics">Data &amp; Analytics</a></li>
                 <li><a href="#ai-agents">AI &amp; Agents</a></li>
-                <li><a href="#about">About us</a></li>
-                <li><a href="#partner">Partner with us</a></li>
-                <li><a href="#contact">Contact us</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 className="footer-heading">Company</h3>
+              <ul className="footer-links">
+                <li><a href="#resource-management">Resource Management</a></li>
+                <li><a href="#partner">Partner With Us</a></li>
+                <li><a href="#careers">Careers</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
               </ul>
             </div>
 
             <div>
               <h3 className="footer-heading">Legal</h3>
               <ul className="footer-links">
-                <li><a href="#legal">Privacy policy</a></li>
-                <li><a href="#legal">Terms of service</a></li>
+                <li><a href="#privacy-policy">Privacy Policy</a></li>
+                <li><a href="#terms-of-use">Terms of Use</a></li>
               </ul>
             </div>
           </div>
@@ -432,8 +478,8 @@ export function SiteFooter() {
           )}
 
           <div className="footer-bottom">
-            <span>© 2026 Aikyanix Core LLC.</span>
-            <span>SAP, Databricks, Microsoft Azure and Power BI are trademarks of their respective owners.</span>
+            <span>© 2026 Tashika Tek Software Solutions. All rights reserved.</span>
+            <span>Product names and trademarks mentioned on this site belong to their respective owners and are used for identification only.</span>
           </div>
         </div>
       </div>
@@ -505,7 +551,7 @@ export function PageHero({
             <ArcBadge
               pill
               size="md"
-              color={tag.variant === 'tech' ? 'teal' : 'amber'}
+              color={tag.variant === 'tech' ? 'teal' : 'teal'}
               className="arc-hero-badge"
             >
               {tag.label}
