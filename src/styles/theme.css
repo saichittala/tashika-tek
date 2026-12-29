@@ -271,9 +271,15 @@ button:focus-visible {
   display: flex;
   align-items: center;
   gap: 8px;
+  width: 100%;
   font-size: 14px;
   font-weight: 600;
   color: var(--text-primary);
+}
+
+.nav-dropdown-core-badge {
+  margin-left: auto;
+  flex: none;
 }
 
 .nav-dropdown-link:hover,

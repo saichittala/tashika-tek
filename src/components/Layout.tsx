@@ -238,7 +238,7 @@ export function SiteNav({ currentRoute }: { currentRoute: string }) {
                         <ItemIcon size={15} className="nav-dropdown-item-icon" aria-hidden="true" />
                         <span>{item.label}</span>
                         {item.featured && (
-                          <ArcBadge pill size="sm" color="teal">
+                          <ArcBadge pill size="sm" color="teal" className="nav-dropdown-core-badge">
                             Core
                           </ArcBadge>
                         )}
